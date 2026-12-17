@@ -1,0 +1,15 @@
+{
+  "name": "Solenne · Casa de alta costura",
+  "short_name": "Solenne",
+  "description": "Colecciones de gala, novia y XV años, Atelier Privé y citas. Prototipo académico.",
+  "lang": "es-MX",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ed",
+  "theme_color": "#141414",
+  "icons": [
+    { "src": "recursos/imagenes/marca/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "recursos/imagenes/marca/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

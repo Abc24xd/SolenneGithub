@@ -1,0 +1,12 @@
+1. Coloca aquí el video de la pasarela con este nombre exacto:
+
+    pasarela.mp4
+
+Recomendado: MP4 (H.264), 16:9, de 5 a 20 segundos, menos de 15 MB.
+2. En js/core/Fotos.js cambia:
+       export const VIDEO_PASARELA = null;
+   por:
+       export const VIDEO_PASARELA = "recursos/video/pasarela.mp4";
+
+La página lo muestra en La Maison, debajo de «Tres divisiones», sin sonido y en bucle.
+Mientras VIDEO_PASARELA sea null, la página muestra la foto de portada.

@@ -1,0 +1,131 @@
+/* =========================================================================
+   responsive.css
+   Probado en 1440×900, 1024×768 y 390×844. En pantallas angostas el menú
+   lateral se vuelve plegable, el panel central usa una columna, la página
+   entera se desplaza y no hay desbordamiento horizontal. No se bloquea el zoom.
+   ========================================================================= */
+
+/* ---------- Escritorio mediano (1024 px) ---------- */
+@media (max-width: 1200px) {
+  .principal { padding: 1.75rem 1.75rem 2.5rem; }
+  .atelier { grid-template-columns: minmax(0, 1fr) 320px; gap: 1.5rem; }
+  .pasos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .asesor { grid-template-columns: 1fr; }
+  .indicadores { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .barra__item--autor { display: none; }
+}
+
+@media (max-width: 1080px) {
+  .cuerpo { grid-template-columns: 215px minmax(0, 1fr); }
+  .encabezado__titulo { display: none; }
+  .encabezado { grid-template-columns: auto 1fr auto; grid-template-areas: "logo . acciones" "aviso aviso aviso"; }
+  .portada { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ficha, .detalle, .historia, .coleccion-cabecera { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ficha__galeria { max-width: 460px; }
+  .detalle > img, .detalle > .galeria { max-width: 560px; }
+  .historia__filosofia { border-left: 0; padding-left: 0; border-top: 1px solid var(--oro); padding-top: 1.5rem; }
+  .salon { grid-template-columns: 1fr; }
+  .atelier { grid-template-columns: 1fr; }
+  .atelier__lateral { position: static; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  .atelier__lateral .boceto { grid-row: span 3; }
+  .admin-barra { grid-template-columns: 1fr; }
+}
+
+/* ---------- Tableta y móvil: menú plegable ---------- */
+@media (max-width: 900px) {
+  .app { height: auto; min-height: 100vh; display: block; }
+  .encabezado {
+    position: sticky; top: 0; z-index: 60;
+    grid-template-columns: auto auto 1fr; grid-template-areas: "menu logo acciones" "aviso aviso aviso";
+    gap: 0 0.75rem; padding: 0.5rem 1rem;
+  }
+  .encabezado__menu {
+    display: inline-flex; grid-area: menu; align-items: center; min-height: 2.75rem; padding: 0.3rem 0.8rem;
+    border: 1px solid var(--negro); background: var(--papel); cursor: pointer; border-radius: var(--radio);
+  }
+  .encabezado__acciones { justify-self: end; }
+  .cuerpo { display: block; }
+  .menu {
+    display: none; position: fixed; z-index: 55; inset: 0 auto 0 0; width: min(300px, 86vw);
+    padding-top: 5.5rem; box-shadow: var(--sombra-dialogo);
+  }
+  body.menu-abierto .menu { display: block; }
+  body.menu-abierto::after {
+    content: ""; position: fixed; inset: 0; z-index: 50; background: rgba(20, 20, 20, 0.4);
+  }
+  .principal { overflow: visible; padding: 1.25rem 1rem 2rem; }
+  .barra { position: sticky; bottom: 0; z-index: 40; gap: 0.1rem 1rem; padding: 0.35rem 1rem; }
+  .avisos { bottom: 5rem; }
+  .divisiones, .destacados { grid-template-columns: 1fr; }
+  .destacados { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+  .formulario__campos { grid-template-columns: 1fr; }
+  .calendario__item { grid-template-columns: 1fr; gap: 0.1rem; }
+  .etapas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- Móvil (390 px) ---------- */
+@media (max-width: 360px) {
+  .logo img { display: none; }
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.9rem; }
+  .encabezado { gap: 0 0.5rem; padding: 0.5rem 0.75rem; }
+  .logo { gap: 0.4rem; }
+  .logo img { width: 30px; height: 30px; }
+  .logo__descriptor { display: none; }
+  .logo__nombre { font-size: 1.2rem; }
+  .perfil__nombre { display: none; }
+  .perfil { padding: 0.2rem; border: 0; background: none; min-width: 2.75rem; justify-content: center; }
+  .encabezado__acciones { gap: 0.35rem; }
+  .boton--area { padding-inline: 0.7rem; font-size: 0.88rem; }
+  .filtros { grid-template-columns: 1fr 1fr; padding: 0.8rem; }
+  .filtros .campo--ancho { grid-column: 1 / -1; }
+  .rejilla-prendas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 0.75rem; }
+  .tarjeta-prenda__nombre { font-size: 1.1rem; }
+  .tarjeta-prenda__cuerpo { padding: 0.7rem; }
+  .boton-favorito__texto { display: none; }
+  .rejilla-colecciones, .rejilla-editorial { grid-template-columns: 1fr; }
+  .pasos { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .paso__nombre { display: none; }
+  .paso { align-items: center; padding: 0.4rem 0; }
+  .atelier__paso { padding: 1rem; }
+  .atelier__lateral { grid-template-columns: 1fr; }
+  .atelier__lateral .boceto { grid-row: auto; }
+  .boceto__lienzo svg { max-height: 300px; }
+  .opciones { grid-template-columns: 1fr; }
+  .medidas { grid-template-columns: 1fr; }
+  .formulario { padding: 1rem; }
+  .datos, .datos--resumen { grid-template-columns: 1fr; gap: 0 0; }
+  .datos dd { margin-bottom: 0.5rem; }
+  .recomendacion { grid-template-columns: 96px minmax(0, 1fr); gap: 0.8rem; }
+  .indicadores { grid-template-columns: 1fr 1fr; }
+  .perfil-activo { grid-template-columns: 1fr; }
+  .barra__item:nth-child(3), .barra__item:nth-child(5) { display: none; }
+  .resultados { flex-wrap: wrap; gap: 0.2rem 1rem; }
+  .portada__marca { font-size: 3.4rem; }
+
+  /* Tablas de Backstage como tarjetas apiladas */
+  .tabla thead { display: none; }
+  .tabla, .tabla tbody, .tabla tr, .tabla th, .tabla td { display: block; width: 100%; }
+  .tabla tr { padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--linea); }
+  .tabla th, .tabla td { border: 0; padding: 0.15rem 0; }
+  .tabla td[data-columna]::before { content: attr(data-columna) ": "; color: var(--tinta-suave); }
+  .tabla__acciones { min-width: 0; margin-top: 0.4rem; }
+  .tabla-contenedor { overflow-x: visible; }
+}
+
+/* Encabezado con buscador, tema e instalación: en pantallas medianas solo íconos */
+@media (max-width: 1280px) {
+  .buscar-global { min-width: auto; }
+  .buscar-global__texto, .buscar-global__atajo { display: none; }
+}
+@media (max-width: 600px) {
+  .encabezado__acciones { gap: 0.3rem; }
+  .boton-instalar { display: none; }
+  .boton-icono { min-width: 2.3rem; min-height: 2.3rem; padding: 0.2rem 0.45rem; }
+  .encabezado .boton--area { padding-inline: 0.6rem; }
+}
+@media (max-width: 400px) {
+  .logo__texto { display: none; }
+}

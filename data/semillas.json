@@ -1,0 +1,1437 @@
+{
+  "version": 1,
+  "prendas": [
+    {
+      "id": "HC-001",
+      "nombre": "Obsidiana",
+      "division": "Gala",
+      "categoria": "Gala",
+      "coleccionId": "COL-G01",
+      "descripcion": "Vestido sirena en seda negra con cristales cosidos a mano a lo largo del corpiño. El corte al bies sigue el cuerpo y se abre a partir de la rodilla.",
+      "inspiracion": "El brillo de la obsidiana cuando la toca la luz de una vela.",
+      "material": "Seda",
+      "color": "Negro",
+      "silueta": "Sirena",
+      "precioBase": 32000,
+      "imagenes": [
+        "recursos/fotos/ia/HC-001.jpg",
+        "recursos/fotos/ia/HC-001-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [
+        "Cristales"
+      ],
+      "largo": "Largo"
+    },
+    {
+      "id": "HC-002",
+      "nombre": "Medianoche Real",
+      "division": "Gala",
+      "categoria": "Noche",
+      "coleccionId": "COL-G01",
+      "descripcion": "Vestido de noche en satén azul royal con falda línea A y bolsillos ocultos. Un diseño sobrio que funciona igual en una cena que en una gala.",
+      "inspiracion": "Los uniformes de gala de principios del siglo XX.",
+      "material": "Satén",
+      "color": "Azul royal",
+      "silueta": "Línea A",
+      "precioBase": 26500,
+      "imagenes": [
+        "recursos/fotos/ia/HC-002.jpg",
+        "recursos/fotos/ia/HC-002-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [],
+      "largo": "Largo"
+    },
+    {
+      "id": "HC-003",
+      "nombre": "Brasa",
+      "division": "Gala",
+      "categoria": "Alfombra roja",
+      "coleccionId": "COL-G01",
+      "descripcion": "Pieza de alfombra roja en seda borgoña con bordado dorado que sube desde el bajo hasta la cadera.",
+      "inspiracion": "Las brasas que quedan encendidas al final de la noche.",
+      "material": "Seda",
+      "color": "Borgoña",
+      "silueta": "Sirena",
+      "precioBase": 42000,
+      "imagenes": [
+        "recursos/fotos/ia/HC-003.jpg",
+        "recursos/fotos/ia/HC-003-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [
+        "Bordado"
+      ],
+      "largo": "Largo"
+    },
+    {
+      "id": "HC-004",
+      "nombre": "Champagne Noir",
+      "division": "Gala",
+      "categoria": "Cóctel",
+      "coleccionId": "COL-G01",
+      "descripcion": "Vestido de cóctel corto en satén champagne, con escote recto y falda con vuelo moderado.",
+      "inspiracion": "Las copas alineadas antes del brindis.",
+      "material": "Satén",
+      "color": "Champagne",
+      "silueta": "Línea A",
+      "precioBase": 15800,
+      "imagenes": [
+        "recursos/fotos/ia/HC-004.jpg",
+        "recursos/fotos/ia/HC-004-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [],
+      "largo": "Corto"
+    },
+    {
+      "id": "HC-005",
+      "nombre": "Esmeralda de Agua",
+      "division": "Gala",
+      "categoria": "Gala",
+      "coleccionId": "COL-G02",
+      "descripcion": "Vestido princesa con varias capas de organza esmeralda que se mueven con el paso. Corpiño estructurado y espalda descubierta.",
+      "inspiracion": "Los estanques de un jardín botánico al amanecer.",
+      "material": "Organza",
+      "color": "Esmeralda",
+      "silueta": "Princesa",
+      "precioBase": 29500,
+      "imagenes": [
+        "recursos/fotos/ia/HC-005.jpg",
+        "recursos/fotos/ia/HC-005-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [],
+      "largo": "Largo"
+    },
+    {
+      "id": "HC-006",
+      "nombre": "Rosa de Bruma",
+      "division": "Gala",
+      "categoria": "Cóctel",
+      "coleccionId": "COL-G02",
+      "descripcion": "Vestido midi en organza rosa con mangas cortas de volante, ideal para bodas de día.",
+      "inspiracion": "La neblina de la mañana sobre un campo de rosas.",
+      "material": "Organza",
+      "color": "Rosa",
+      "silueta": "Línea A",
+      "precioBase": 14200,
+      "imagenes": [
+        "recursos/fotos/ia/HC-006.jpg",
+        "recursos/fotos/ia/HC-006-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [],
+      "largo": "Midi"
+    },
+    {
+      "id": "HC-007",
+      "nombre": "Marfil Solar",
+      "division": "Gala",
+      "categoria": "Noche",
+      "coleccionId": "COL-G02",
+      "descripcion": "Vestido sirena de encaje marfil con capa ligera que cae desde los hombros.",
+      "inspiracion": "La luz del mediodía filtrada por una celosía.",
+      "material": "Encaje",
+      "color": "Marfil",
+      "silueta": "Sirena",
+      "precioBase": 34800,
+      "imagenes": [
+        "recursos/fotos/ia/HC-007.jpg",
+        "recursos/fotos/ia/HC-007-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [
+        "Capa"
+      ],
+      "largo": "Largo"
+    },
+    {
+      "id": "HC-008",
+      "nombre": "Sastre Jardín",
+      "division": "Gala",
+      "categoria": "Traje",
+      "coleccionId": "COL-G02",
+      "descripcion": "Traje de dos piezas con saco recto y pantalón de pierna amplia en seda negra. Para quien prefiere pantalón en una gala.",
+      "inspiracion": "Los jardineros elegantes de los invernaderos victorianos.",
+      "material": "Seda",
+      "color": "Negro",
+      "silueta": "Recta",
+      "precioBase": 21500,
+      "imagenes": [
+        "recursos/fotos/ia/HC-008.jpg",
+        "recursos/fotos/ia/HC-008-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado"
+      ],
+      "detallesIncluidos": [],
+      "largo": "Largo"
+    },
+    {
+      "id": "BR-001",
+      "nombre": "Alba",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N01",
+      "descripcion": "Vestido nupcial en seda marfil con escote corazón y cola capilla. Incluye velo de tul a juego.",
+      "inspiracion": "El primer rayo de luz que entra a una capilla.",
+      "material": "Seda",
+      "color": "Marfil",
+      "silueta": "Línea A",
+      "precioBase": 48000,
+      "imagenes": [
+        "recursos/fotos/ia/BR-001.jpg",
+        "recursos/fotos/ia/BR-001-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [
+        "Velo"
+      ],
+      "cola": "Capilla",
+      "escote": "Corazón"
+    },
+    {
+      "id": "BR-002",
+      "nombre": "Promesa",
+      "division": "Novia",
+      "categoria": "Civil",
+      "coleccionId": "COL-N01",
+      "descripcion": "Vestido sirena para boda civil, sin cola, con escote en V y espalda con botones forrados.",
+      "inspiracion": "La firma de un acta escrita con la mejor pluma de la casa.",
+      "material": "Satén",
+      "color": "Marfil",
+      "silueta": "Sirena",
+      "precioBase": 31000,
+      "imagenes": [
+        "recursos/fotos/ia/BR-002.jpg",
+        "recursos/fotos/ia/BR-002-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [],
+      "cola": "Sin cola",
+      "escote": "V"
+    },
+    {
+      "id": "BR-003",
+      "nombre": "Brisa de Abril",
+      "division": "Novia",
+      "categoria": "Recepción",
+      "coleccionId": "COL-N01",
+      "descripcion": "Vestido para la recepción en organza champagne, con falda amplia que permite bailar toda la noche.",
+      "inspiracion": "Las tardes templadas de abril en una hacienda.",
+      "material": "Organza",
+      "color": "Champagne",
+      "silueta": "Princesa",
+      "precioBase": 36500,
+      "imagenes": [
+        "recursos/fotos/ia/BR-003.jpg",
+        "recursos/fotos/ia/BR-003-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [],
+      "cola": "Barrida",
+      "escote": "Redondo"
+    },
+    {
+      "id": "BR-004",
+      "nombre": "Seda Lunar",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N01",
+      "descripcion": "Vestido sirena con cola catedral y cristales distribuidos como reflejos de luna.",
+      "inspiracion": "La luna llena reflejada en el agua.",
+      "material": "Seda",
+      "color": "Marfil",
+      "silueta": "Sirena",
+      "precioBase": 52000,
+      "imagenes": [
+        "recursos/fotos/ia/BR-004.jpg",
+        "recursos/fotos/ia/BR-004-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [
+        "Cristales"
+      ],
+      "cola": "Catedral",
+      "escote": "V"
+    },
+    {
+      "id": "BR-005",
+      "nombre": "Catedral",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N02",
+      "descripcion": "La pieza principal de la colección: encaje completo, bordado a mano y cola catedral de cuatro metros.",
+      "inspiracion": "Los rosetones de vitral y su geometría repetida.",
+      "material": "Encaje",
+      "color": "Marfil",
+      "silueta": "Princesa",
+      "precioBase": 68000,
+      "imagenes": [
+        "recursos/fotos/ia/BR-005.jpg",
+        "recursos/fotos/ia/BR-005-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [
+        "Velo",
+        "Bordado"
+      ],
+      "cola": "Catedral",
+      "escote": "Corazón"
+    },
+    {
+      "id": "BR-006",
+      "nombre": "Rosa Antigua",
+      "division": "Novia",
+      "categoria": "Ceremonia",
+      "coleccionId": "COL-N02",
+      "descripcion": "Vestido de novia en tul bordado rosa empolvado, para quien busca una alternativa al blanco.",
+      "inspiracion": "Las fotografías de boda coloreadas a mano.",
+      "material": "Tul bordado",
+      "color": "Rosa",
+      "silueta": "Línea A",
+      "precioBase": 45000,
+      "imagenes": [
+        "recursos/fotos/ia/BR-006.jpg",
+        "recursos/fotos/ia/BR-006-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [],
+      "cola": "Capilla",
+      "escote": "Corazón"
+    },
+    {
+      "id": "BR-007",
+      "nombre": "Encaje del Valle",
+      "division": "Novia",
+      "categoria": "Civil",
+      "coleccionId": "COL-N02",
+      "descripcion": "Vestido de encaje champagne con escote redondo y mangas que pueden añadirse en la prueba.",
+      "inspiracion": "Los manteles de encaje de las fiestas de pueblo.",
+      "material": "Encaje",
+      "color": "Champagne",
+      "silueta": "Sirena",
+      "precioBase": 39500,
+      "imagenes": [
+        "recursos/fotos/ia/BR-007.jpg",
+        "recursos/fotos/ia/BR-007-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [],
+      "cola": "Sin cola",
+      "escote": "Redondo"
+    },
+    {
+      "id": "BR-008",
+      "nombre": "Último Baile",
+      "division": "Novia",
+      "categoria": "Recepción",
+      "coleccionId": "COL-N02",
+      "descripcion": "Vestido ligero para el cambio de la recepción, con tul bordado y cristales que brillan en la pista.",
+      "inspiracion": "El último vals, cuando ya solo quedan los amigos.",
+      "material": "Tul bordado",
+      "color": "Marfil",
+      "silueta": "Línea A",
+      "precioBase": 33000,
+      "imagenes": [
+        "recursos/fotos/ia/BR-008.jpg",
+        "recursos/fotos/ia/BR-008-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Velo"
+      ],
+      "detallesIncluidos": [
+        "Cristales"
+      ],
+      "cola": "Barrida",
+      "escote": "V"
+    },
+    {
+      "id": "XV-001",
+      "nombre": "Corona de Zafiro",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X01",
+      "descripcion": "Vestido princesa en satén azul royal con corsé estructurado y tiara incluida.",
+      "inspiracion": "Las joyas de una corona guardadas en terciopelo.",
+      "material": "Satén",
+      "color": "Azul royal",
+      "silueta": "Princesa",
+      "precioBase": 27500,
+      "imagenes": [
+        "recursos/fotos/ia/XV-001.jpg",
+        "recursos/fotos/ia/XV-001-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Tiara"
+      ],
+      "tematica": "Royal Princess",
+      "caracteristicas": [
+        "Corsé con varillas",
+        "Falda con crinolina"
+      ]
+    },
+    {
+      "id": "XV-002",
+      "nombre": "Reina de Marfil",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X02",
+      "descripcion": "Vestido de seda marfil con cristales en el corpiño y falda de gran volumen.",
+      "inspiracion": "Los retratos de reinas pintados al óleo.",
+      "material": "Seda",
+      "color": "Marfil",
+      "silueta": "Princesa",
+      "precioBase": 31000,
+      "imagenes": [
+        "recursos/fotos/ia/XV-002.jpg",
+        "recursos/fotos/ia/XV-002-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Cristales"
+      ],
+      "tematica": "Royal Princess",
+      "caracteristicas": [
+        "Corsé con varillas"
+      ]
+    },
+    {
+      "id": "XV-003",
+      "nombre": "Jardín Secreto",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X02",
+      "descripcion": "Tul bordado esmeralda con flores aplicadas que suben por la falda. Las mangas se retiran para el baile.",
+      "inspiracion": "Un jardín escondido detrás de una puerta de hierro.",
+      "material": "Tul bordado",
+      "color": "Esmeralda",
+      "silueta": "Princesa",
+      "precioBase": 24800,
+      "imagenes": [
+        "recursos/fotos/ia/XV-003.jpg",
+        "recursos/fotos/ia/XV-003-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Capa",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Bordado"
+      ],
+      "tematica": "Enchanted Garden",
+      "caracteristicas": [
+        "Mangas desmontables"
+      ]
+    },
+    {
+      "id": "XV-004",
+      "nombre": "Flor de Durazno",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X02",
+      "descripcion": "Vestido línea A en organza rosa, ligero y fácil de llevar durante toda la fiesta.",
+      "inspiracion": "Los árboles de durazno en floración.",
+      "material": "Organza",
+      "color": "Rosa",
+      "silueta": "Línea A",
+      "precioBase": 19800,
+      "imagenes": [
+        "recursos/fotos/ia/XV-004.jpg",
+        "recursos/fotos/ia/XV-004-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [],
+      "tematica": "Enchanted Garden",
+      "caracteristicas": [
+        "Mangas desmontables"
+      ]
+    },
+    {
+      "id": "XV-005",
+      "nombre": "Vía Láctea",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X01",
+      "descripcion": "Cientos de cristales sobre tul azul que recuerdan un cielo despejado.",
+      "inspiracion": "La Vía Láctea vista desde la sierra.",
+      "material": "Tul bordado",
+      "color": "Azul royal",
+      "silueta": "Princesa",
+      "precioBase": 29900,
+      "imagenes": [
+        "recursos/fotos/ia/XV-005.jpg",
+        "recursos/fotos/ia/XV-005-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Cristales"
+      ],
+      "tematica": "Celestial Dreams",
+      "caracteristicas": [
+        "Falda con crinolina"
+      ]
+    },
+    {
+      "id": "XV-006",
+      "nombre": "Luna Champagne",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X01",
+      "descripcion": "Silueta sirena en satén champagne para una quinceañera que busca un estilo más adulto.",
+      "inspiracion": "La luna creciente sobre el horizonte.",
+      "material": "Satén",
+      "color": "Champagne",
+      "silueta": "Sirena",
+      "precioBase": 23500,
+      "imagenes": [
+        "recursos/fotos/ia/XV-006.jpg",
+        "recursos/fotos/ia/XV-006-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Cristales",
+        "Capa",
+        "Tiara"
+      ],
+      "detallesIncluidos": [],
+      "tematica": "Celestial Dreams",
+      "caracteristicas": []
+    },
+    {
+      "id": "XV-007",
+      "nombre": "Línea Pura",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X01",
+      "descripcion": "Vestido negro de líneas limpias, sin adornos de más. Elegancia moderna para el cambio de la noche.",
+      "inspiracion": "La arquitectura minimalista y sus sombras.",
+      "material": "Satén",
+      "color": "Negro",
+      "silueta": "Sirena",
+      "precioBase": 21000,
+      "imagenes": [
+        "recursos/fotos/ia/XV-007.jpg",
+        "recursos/fotos/ia/XV-007-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Cristales",
+        "Capa"
+      ],
+      "detallesIncluidos": [],
+      "tematica": "Modern Elegance",
+      "caracteristicas": []
+    },
+    {
+      "id": "XV-008",
+      "nombre": "Borgoña Moderna",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X01",
+      "descripcion": "Seda borgoña con falda línea A y mangas desmontables para pasar del vals a la pista.",
+      "inspiracion": "El terciopelo de los teatros antiguos.",
+      "material": "Seda",
+      "color": "Borgoña",
+      "silueta": "Línea A",
+      "precioBase": 22400,
+      "imagenes": [
+        "recursos/fotos/ia/XV-008.jpg",
+        "recursos/fotos/ia/XV-008-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Tiara"
+      ],
+      "detallesIncluidos": [],
+      "tematica": "Modern Elegance",
+      "caracteristicas": [
+        "Mangas desmontables"
+      ]
+    },
+    {
+      "id": "XV-009",
+      "nombre": "Talavera",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X02",
+      "descripcion": "Tul marfil con bordado inspirado en los patrones de la cerámica de talavera.",
+      "inspiracion": "Los azulejos de una cocina poblana.",
+      "material": "Tul bordado",
+      "color": "Marfil",
+      "silueta": "Princesa",
+      "precioBase": 33500,
+      "imagenes": [
+        "recursos/fotos/ia/XV-009.jpg",
+        "recursos/fotos/ia/XV-009-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Bordado"
+      ],
+      "tematica": "Herencia Mexicana",
+      "caracteristicas": [
+        "Corsé con varillas"
+      ]
+    },
+    {
+      "id": "XV-010",
+      "nombre": "Rebozo de Seda",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X02",
+      "descripcion": "Vestido de seda borgoña con capa ligera que se lleva como rebozo sobre los hombros.",
+      "inspiracion": "Los rebozos de seda de Santa María del Río.",
+      "material": "Seda",
+      "color": "Borgoña",
+      "silueta": "Línea A",
+      "precioBase": 26000,
+      "imagenes": [
+        "recursos/fotos/ia/XV-010.jpg",
+        "recursos/fotos/ia/XV-010-detalle.jpg"
+      ],
+      "disponibilidad": "Sobre pedido",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Capa",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Bordado"
+      ],
+      "tematica": "Herencia Mexicana",
+      "caracteristicas": []
+    },
+    {
+      "id": "XV-011",
+      "nombre": "Primer Vals",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X01",
+      "descripcion": "El vestido clásico de quinceañera: tul rosa, falda amplia y tiara incluida.",
+      "inspiracion": "La música de una caja de recuerdos.",
+      "material": "Tul bordado",
+      "color": "Rosa",
+      "silueta": "Princesa",
+      "precioBase": 25500,
+      "imagenes": [
+        "recursos/fotos/ia/XV-011.jpg",
+        "recursos/fotos/ia/XV-011-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [
+        "Tiara"
+      ],
+      "tematica": "Romantic Dreams",
+      "caracteristicas": [
+        "Falda con crinolina"
+      ]
+    },
+    {
+      "id": "XV-012",
+      "nombre": "Carta de Amor",
+      "division": "XV",
+      "categoria": "Vestido de XV",
+      "coleccionId": "COL-X02",
+      "descripcion": "Encaje marfil con espalda de botones y mangas desmontables de tul.",
+      "inspiracion": "Una carta escrita a mano y guardada en un cajón.",
+      "material": "Encaje",
+      "color": "Marfil",
+      "silueta": "Línea A",
+      "precioBase": 28000,
+      "imagenes": [
+        "recursos/fotos/ia/XV-012.jpg",
+        "recursos/fotos/ia/XV-012-detalle.jpg"
+      ],
+      "disponibilidad": "Disponible",
+      "activo": true,
+      "complementosAdmitidos": [
+        "Bordado",
+        "Cristales",
+        "Capa",
+        "Sobrefalda",
+        "Tiara"
+      ],
+      "detallesIncluidos": [],
+      "tematica": "Romantic Dreams",
+      "caracteristicas": [
+        "Mangas desmontables"
+      ]
+    }
+  ],
+  "colecciones": [
+    {
+      "id": "COL-G01",
+      "nombre": "Noche de Obsidiana",
+      "division": "Gala",
+      "temporada": "Otoño-Invierno",
+      "anio": 2025,
+      "inspiracion": "La piedra volcánica pulida: superficies oscuras que guardan destellos.",
+      "descripcion": "Vestidos de gala y noche en tonos profundos, cortes al bies y brillos contenidos. Una colección pensada para entradas lentas y fotografías con poca luz.",
+      "imagen": "recursos/fotos/ia/COL-G01.jpg",
+      "activo": true
+    },
+    {
+      "id": "COL-G02",
+      "nombre": "Jardín de Luz",
+      "division": "Gala",
+      "temporada": "Primavera-Verano",
+      "anio": 2026,
+      "inspiracion": "Los invernaderos al amanecer y la luz filtrada entre hojas.",
+      "descripcion": "Organzas ligeras, verdes y rosas de vivero, y un traje sastre para quien prefiere pantalón. Piezas frescas para bodas de día y galas al aire libre.",
+      "imagen": "recursos/fotos/ia/COL-G02.jpg",
+      "activo": true
+    },
+    {
+      "id": "COL-N01",
+      "nombre": "Votos de Seda",
+      "division": "Novia",
+      "temporada": "Primavera-Verano",
+      "anio": 2025,
+      "inspiracion": "Las cartas de amor guardadas en papel de seda.",
+      "descripcion": "Vestidos nupciales de líneas limpias en seda y satén, con colas moderadas para ceremonias religiosas, civiles y recepciones.",
+      "imagen": "recursos/fotos/ia/COL-N01.jpg",
+      "activo": true
+    },
+    {
+      "id": "COL-N02",
+      "nombre": "Catedral de Encaje",
+      "division": "Novia",
+      "temporada": "Otoño-Invierno",
+      "anio": 2026,
+      "inspiracion": "Los rosetones de las catedrales y el encaje de bolillo.",
+      "descripcion": "Encajes, tules bordados y colas catedral para bodas de gran formato. Cada vestido combina trabajo artesanal con estructura interna ligera.",
+      "imagen": "recursos/fotos/ia/COL-N02.jpg",
+      "activo": true
+    },
+    {
+      "id": "COL-X01",
+      "nombre": "Quince Constelaciones",
+      "division": "XV",
+      "temporada": "Otoño-Invierno",
+      "anio": 2025,
+      "inspiracion": "Un mapa del cielo dibujado para una sola noche.",
+      "descripcion": "Vestidos de XV años con cristales como estrellas, azules nocturnos y siluetas que van de la princesa clásica a la sirena moderna.",
+      "imagen": "recursos/fotos/ia/COL-X01.jpg",
+      "activo": true
+    },
+    {
+      "id": "COL-X02",
+      "nombre": "Raíces y Coronas",
+      "division": "XV",
+      "temporada": "Primavera-Verano",
+      "anio": 2026,
+      "inspiracion": "Los jardines de las abuelas y los bordados que pasan de generación en generación.",
+      "descripcion": "Bordados de inspiración mexicana, jardines encantados y princesas de marfil. Una colección que celebra de dónde viene cada quinceañera.",
+      "imagen": "recursos/fotos/ia/COL-X02.jpg",
+      "activo": true
+    }
+  ],
+  "clientes": [
+    {
+      "id": "CLI-001",
+      "nombre": "Mariana Ortega Salas",
+      "correo": "mariana.ortega@example.com",
+      "telefono": "+52 715 100 2001",
+      "pais": "MX"
+    },
+    {
+      "id": "CLI-002",
+      "nombre": "Daniela Rivas Peña",
+      "correo": "daniela.rivas@example.com",
+      "telefono": "+52 443 200 3002",
+      "pais": "MX"
+    },
+    {
+      "id": "CLI-003",
+      "nombre": "Jorge Luis Medina Cruz",
+      "correo": "jorge.medina@example.com",
+      "telefono": "+52 715 300 4003",
+      "pais": "MX"
+    }
+  ],
+  "citas": [
+    {
+      "id": "CIT-001",
+      "clienteId": "CLI-001",
+      "servicio": "Asesoría",
+      "fecha": "2026-11-20",
+      "hora": "11:00",
+      "division": "Gala",
+      "prendaId": "HC-001",
+      "cotizacionId": "",
+      "observaciones": "Busca vestido para una gala de fin de año.",
+      "estado": "Realizada",
+      "fechaRegistro": "2026-11-10T16:00:00.000Z",
+      "historial": [
+        {
+          "estado": "Pendiente",
+          "fecha": "2026-11-10T16:00:00.000Z"
+        },
+        {
+          "estado": "Confirmada",
+          "fecha": "2026-11-11T15:00:00.000Z"
+        },
+        {
+          "estado": "Realizada",
+          "fecha": "2026-11-20T18:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CIT-002",
+      "clienteId": "CLI-003",
+      "servicio": "Prueba",
+      "fecha": "2026-11-28",
+      "hora": "16:00",
+      "division": "XV",
+      "prendaId": "",
+      "cotizacionId": "COT-001",
+      "observaciones": "Primera prueba del vestido Jardín Secreto. Asiste con su hija.",
+      "estado": "Confirmada",
+      "fechaRegistro": "2026-11-13T17:00:00.000Z",
+      "historial": [
+        {
+          "estado": "Pendiente",
+          "fecha": "2026-11-13T17:00:00.000Z"
+        },
+        {
+          "estado": "Confirmada",
+          "fecha": "2026-11-14T16:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CIT-003",
+      "clienteId": "CLI-002",
+      "servicio": "Consulta de diseño",
+      "fecha": "2027-01-16",
+      "hora": "12:00",
+      "division": "Novia",
+      "prendaId": "BR-005",
+      "cotizacionId": "",
+      "observaciones": "Boda en octubre de 2027; le interesa la cola catedral.",
+      "estado": "Pendiente",
+      "fechaRegistro": "2026-11-25T20:00:00.000Z",
+      "historial": [
+        {
+          "estado": "Pendiente",
+          "fecha": "2026-11-25T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CIT-004",
+      "clienteId": "CLI-001",
+      "servicio": "Toma de medidas",
+      "fecha": "2027-01-18",
+      "hora": "10:00",
+      "division": "Gala",
+      "prendaId": "",
+      "cotizacionId": "COT-002",
+      "observaciones": "",
+      "estado": "Confirmada",
+      "fechaRegistro": "2026-11-26T18:00:00.000Z",
+      "historial": [
+        {
+          "estado": "Pendiente",
+          "fecha": "2026-11-26T18:00:00.000Z"
+        },
+        {
+          "estado": "Confirmada",
+          "fecha": "2026-11-27T15:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "cotizaciones": [
+    {
+      "id": "COT-001",
+      "clienteId": "CLI-003",
+      "fecha": "2026-10-30T17:20:00.000Z",
+      "configuracion": {
+        "id": "CFG-SEED0001",
+        "prendaId": "XV-003",
+        "tipo": "XV",
+        "silueta": "Princesa",
+        "tejido": "Tul bordado",
+        "color": "Esmeralda",
+        "escote": "Corazón",
+        "mangas": "Corta",
+        "detalles": [
+          "Bordado",
+          "Tiara"
+        ],
+        "confeccion": "A medida",
+        "medidas": {
+          "busto": 86,
+          "cintura": 68,
+          "cadera": 94,
+          "estatura": 160
+        }
+      },
+      "desglose": [
+        {
+          "concepto": "Precio base",
+          "detalle": "Jardín Secreto (XV-003)",
+          "importe": 24800,
+          "incluido": false
+        },
+        {
+          "concepto": "Tejido",
+          "detalle": "Tul bordado (incluido en el diseño)",
+          "importe": 0,
+          "incluido": true
+        },
+        {
+          "concepto": "Detalle",
+          "detalle": "Bordado (incluido en el diseño)",
+          "importe": 0,
+          "incluido": true
+        },
+        {
+          "concepto": "Detalle",
+          "detalle": "Tiara",
+          "importe": 1800,
+          "incluido": false
+        },
+        {
+          "concepto": "Confección",
+          "detalle": "A medida",
+          "importe": 5000,
+          "incluido": false
+        }
+      ],
+      "totalMXN": 31600,
+      "conversion": null
+    },
+    {
+      "id": "COT-002",
+      "clienteId": "CLI-001",
+      "fecha": "2026-11-15T19:05:00.000Z",
+      "configuracion": {
+        "id": "CFG-SEED0002",
+        "prendaId": "",
+        "tipo": "Gala",
+        "silueta": "Sirena",
+        "tejido": "Seda",
+        "color": "Negro",
+        "escote": "V",
+        "mangas": "Sin mangas",
+        "detalles": [
+          "Cristales",
+          "Capa"
+        ],
+        "confeccion": "Estándar",
+        "medidas": {}
+      },
+      "desglose": [
+        {
+          "concepto": "Precio base",
+          "detalle": "Gala desde cero",
+          "importe": 18000,
+          "incluido": false
+        },
+        {
+          "concepto": "Tejido",
+          "detalle": "Seda",
+          "importe": 4500,
+          "incluido": false
+        },
+        {
+          "concepto": "Detalle",
+          "detalle": "Cristales",
+          "importe": 4500,
+          "incluido": false
+        },
+        {
+          "concepto": "Detalle",
+          "detalle": "Capa",
+          "importe": 2800,
+          "incluido": false
+        },
+        {
+          "concepto": "Confección",
+          "detalle": "Estándar",
+          "importe": 0,
+          "incluido": false
+        }
+      ],
+      "totalMXN": 29800,
+      "conversion": null
+    }
+  ],
+  "encargos": [
+    {
+      "id": "ENC-001",
+      "clienteId": "CLI-003",
+      "cotizacionId": "COT-001",
+      "fechaCreacion": "2026-11-02",
+      "fechaEstimada": "2027-03-15",
+      "etapasCompletadas": 3,
+      "historial": [
+        {
+          "etapa": "Consulta",
+          "fecha": "2026-11-02T18:00:00.000Z"
+        },
+        {
+          "etapa": "Aprobación",
+          "fecha": "2026-11-06T17:30:00.000Z"
+        },
+        {
+          "etapa": "Medidas",
+          "fecha": "2026-11-12T16:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "tecnicas": [
+    {
+      "id": "TEC-001",
+      "titulo": "Bordado a mano con hilo metálico",
+      "imagen": "recursos/fotos/ia/TEC-001.jpg",
+      "categoria": "Bordado",
+      "descripcion": "El bordado se trabaja sobre bastidor, puntada por puntada, con hilo metálico dorado y seda. Un panel de corpiño puede llevar entre 30 y 60 horas de trabajo. Se borda antes de armar la prenda para que el dibujo continúe sobre las costuras.",
+      "etapas": [
+        "Dibujo del motivo a escala real",
+        "Transferencia del dibujo a la tela",
+        "Montaje en bastidor",
+        "Bordado de contornos",
+        "Relleno y aplicación de hilo metálico",
+        "Planchado al reverso y revisión"
+      ],
+      "prendas": [
+        "HC-003",
+        "BR-005",
+        "XV-009"
+      ]
+    },
+    {
+      "id": "TEC-002",
+      "titulo": "Patronaje a la medida",
+      "imagen": "recursos/fotos/ia/TEC-002.jpg",
+      "categoria": "Patronaje",
+      "descripcion": "Cada pieza parte de un patrón base que se ajusta con las medidas de la persona. El patrón se corta primero en tela de prueba (toile) para corregir el ajuste antes de tocar la tela definitiva.",
+      "etapas": [
+        "Toma de medidas",
+        "Trazo del patrón base",
+        "Ajuste por silueta",
+        "Corte de la tela de prueba",
+        "Prueba y correcciones",
+        "Patrón final"
+      ],
+      "prendas": [
+        "HC-008",
+        "BR-002"
+      ]
+    },
+    {
+      "id": "TEC-003",
+      "titulo": "Drapeado sobre maniquí",
+      "imagen": "recursos/fotos/ia/TEC-003.jpg",
+      "categoria": "Drapeado",
+      "descripcion": "En lugar de dibujar en papel, la tela se prende con alfileres directamente sobre el maniquí. Así se ve cómo cae la seda antes de cortar, algo esencial en cortes al bies.",
+      "etapas": [
+        "Preparación del maniquí",
+        "Colocación de la tela al hilo o al bies",
+        "Pliegues y fruncidos con alfileres",
+        "Marcado de costuras",
+        "Traslado al patrón"
+      ],
+      "prendas": [
+        "HC-001",
+        "HC-005"
+      ]
+    },
+    {
+      "id": "TEC-004",
+      "titulo": "Aplicación de encaje",
+      "imagen": "recursos/fotos/ia/TEC-004.jpg",
+      "categoria": "Encaje",
+      "descripcion": "El encaje se recorta siguiendo sus propios motivos y se cose a mano sobre un tul de base, de modo que las uniones no se noten. Los bordes festoneados se conservan para terminar mangas y bajos.",
+      "etapas": [
+        "Selección de motivos",
+        "Recorte siguiendo el dibujo",
+        "Colocación sobre tul",
+        "Puntada invisible",
+        "Remate de festones"
+      ],
+      "prendas": [
+        "BR-005",
+        "BR-007",
+        "XV-012"
+      ]
+    },
+    {
+      "id": "TEC-005",
+      "titulo": "Aplicaciones de cristal",
+      "imagen": "recursos/fotos/ia/TEC-005.jpg",
+      "categoria": "Aplicaciones",
+      "descripcion": "Los cristales se cosen uno a uno, nunca se pegan, para que resistan el movimiento del baile. Se distribuyen en degradado: más densos en el corpiño y dispersos hacia el bajo.",
+      "etapas": [
+        "Diseño del degradado",
+        "Marcado de posiciones",
+        "Costura de cada cristal",
+        "Revisión de firmeza"
+      ],
+      "prendas": [
+        "HC-001",
+        "BR-004",
+        "XV-005"
+      ]
+    },
+    {
+      "id": "TEC-006",
+      "titulo": "Confección y acabados",
+      "imagen": "recursos/fotos/ia/TEC-006.jpg",
+      "categoria": "Confección",
+      "descripcion": "El armado final incluye forros, varillas del corsé, crinolinas y cierres ocultos. Los acabados interiores se hacen con el mismo cuidado que el exterior porque sostienen la forma de la prenda.",
+      "etapas": [
+        "Unión de piezas",
+        "Estructura interna",
+        "Forro",
+        "Cierres y botones",
+        "Dobladillo a mano",
+        "Planchado final"
+      ],
+      "prendas": [
+        "XV-001",
+        "XV-002",
+        "BR-001"
+      ]
+    }
+  ],
+  "eventos": [
+    {
+      "id": "EVT-001",
+      "titulo": "Pasarela Noche de Obsidiana",
+      "fecha": "2025-10-18",
+      "lugar": "Salón Las Acacias, Zitácuaro",
+      "coleccionId": "COL-G01",
+      "division": "Gala",
+      "descripcion": "Presentación de la colección de gala otoño-invierno 2025 con iluminación baja y música en vivo.",
+      "imagenes": [
+        "recursos/fotos/ia/EVT-001.jpg",
+        "recursos/fotos/ia/COL-G01.jpg"
+      ],
+      "prendas": [
+        "HC-001",
+        "HC-002",
+        "HC-003",
+        "HC-004"
+      ]
+    },
+    {
+      "id": "EVT-002",
+      "titulo": "Votos al atardecer",
+      "fecha": "2026-05-23",
+      "lugar": "Jardín de la Hacienda El Ocote (ficticio)",
+      "coleccionId": "COL-N01",
+      "division": "Novia",
+      "descripcion": "Desfile nupcial al aire libre durante la puesta de sol, con la colección Votos de Seda.",
+      "imagenes": [
+        "recursos/fotos/ia/EVT-002.jpg",
+        "recursos/fotos/ia/COL-N01.jpg"
+      ],
+      "prendas": [
+        "BR-001",
+        "BR-002",
+        "BR-003",
+        "BR-004"
+      ]
+    },
+    {
+      "id": "EVT-003",
+      "titulo": "Constelaciones: noche de XV",
+      "fecha": "2027-02-20",
+      "lugar": "Planetario Municipal (ficticio)",
+      "coleccionId": "COL-X01",
+      "division": "XV",
+      "descripcion": "Pasarela de vestidos de XV bajo una cúpula estrellada. Entrada libre con registro previo.",
+      "imagenes": [
+        "recursos/fotos/ia/EVT-003.jpg",
+        "recursos/fotos/ia/COL-X01.jpg"
+      ],
+      "prendas": [
+        "XV-001",
+        "XV-005",
+        "XV-006",
+        "XV-007",
+        "XV-011"
+      ]
+    },
+    {
+      "id": "EVT-004",
+      "titulo": "Jardín de Luz en pasarela",
+      "fecha": "2027-05-15",
+      "lugar": "Invernadero del Parque Central (ficticio)",
+      "coleccionId": "COL-G02",
+      "division": "Gala",
+      "descripcion": "Presentación de la colección primavera-verano 2026 entre plantas y luz natural.",
+      "imagenes": [
+        "recursos/fotos/ia/EVT-004.jpg",
+        "recursos/fotos/ia/COL-G02.jpg"
+      ],
+      "prendas": [
+        "HC-005",
+        "HC-006",
+        "HC-007",
+        "HC-008"
+      ]
+    }
+  ],
+  "articulos": [
+    {
+      "id": "ART-001",
+      "titulo": "Tendencias de gala para 2027",
+      "imagen": "recursos/fotos/ia/ART-001.jpg",
+      "autor": "Paula Esquivel (redacción ficticia)",
+      "fecha": "2026-11-10",
+      "categoria": "Tendencias",
+      "resumen": "Los tonos joya, las capas ligeras y el regreso del traje sastre marcan la temporada en nuestro taller.",
+      "cuerpo": "Para la temporada 2027 en el taller vemos tres pedidos que se repiten. El primero son los tonos joya: esmeralda, borgoña y azul royal en lugar del negro de siempre. El segundo son las capas ligeras que caen desde los hombros y se pueden quitar para bailar. El tercero es el traje sastre para gala, cada vez más solicitado por personas que prefieren pantalón.\n\nEstas observaciones son del propio taller y no pretenden describir el mercado en general. Sirven como guía para quien está eligiendo diseño.",
+      "fuente": "",
+      "prendas": [
+        "HC-002",
+        "HC-007",
+        "HC-008"
+      ]
+    },
+    {
+      "id": "ART-002",
+      "titulo": "Breve historia de la alta costura",
+      "imagen": "recursos/fotos/ia/ART-002.jpg",
+      "autor": "Tomás Villaseñor (redacción ficticia)",
+      "fecha": "2026-09-02",
+      "categoria": "Historia",
+      "resumen": "Cómo nació en París a mediados del siglo XIX la idea de diseñar colecciones completas para una clientela particular.",
+      "cuerpo": "La alta costura surgió en París a mediados del siglo XIX, cuando algunos modistos empezaron a presentar colecciones propias en lugar de copiar lo que pedía cada clienta. A Charles Frederick Worth se le suele considerar pionero de esa forma de trabajar.\n\nEn Francia, «haute couture» es una denominación regulada que solo pueden usar las casas que cumplen ciertos requisitos. Por eso Solenne, que es una marca ficticia de un proyecto escolar, habla de alta costura como estilo de trabajo artesanal y no como certificación.",
+      "fuente": "https://es.wikipedia.org/wiki/Alta_costura",
+      "prendas": []
+    },
+    {
+      "id": "ART-003",
+      "titulo": "Charles Frederick Worth, el modisto que firmó sus vestidos",
+      "imagen": "recursos/fotos/ia/ART-003.jpg",
+      "autor": "Tomás Villaseñor (redacción ficticia)",
+      "fecha": "2026-08-15",
+      "categoria": "Diseñadores",
+      "resumen": "El diseñador inglés que trabajó en París y popularizó la idea de presentar colecciones con modelos vivos.",
+      "cuerpo": "Charles Frederick Worth nació en Inglaterra y desarrolló su carrera en París. Se le atribuye haber popularizado que el diseñador decidiera el estilo de la colección y la presentara con modelos, en lugar de solo ejecutar los encargos de cada clienta.\n\nEn nuestro taller recordamos su historia cada vez que firmamos la etiqueta interior de un vestido: la idea de que una prenda tiene autoría.",
+      "fuente": "https://es.wikipedia.org/wiki/Charles_Frederick_Worth",
+      "prendas": []
+    },
+    {
+      "id": "ART-004",
+      "titulo": "Del papel al patrón digital",
+      "imagen": "recursos/fotos/ia/ART-004.jpg",
+      "autor": "Lucía Barragán (redacción ficticia)",
+      "fecha": "2026-10-05",
+      "categoria": "Tecnología",
+      "resumen": "Escanear patrones y probar siluetas en pantalla ahorra tela, pero la prueba en el cuerpo sigue siendo indispensable.",
+      "cuerpo": "Digitalizar los patrones permite guardarlos, ajustarlos y reutilizarlos sin que el papel se desgaste. En este proyecto, el Atelier Privé hace algo parecido con un boceto que cambia según la silueta, el color y los complementos.\n\nAun así, ningún programa sustituye la prueba en persona: la tela real se mueve distinto en cada cuerpo.",
+      "fuente": "",
+      "prendas": [
+        "XV-003"
+      ]
+    },
+    {
+      "id": "ART-005",
+      "titulo": "Un vestido para más de una noche",
+      "imagen": "recursos/fotos/ia/ART-005.jpg",
+      "autor": "Paula Esquivel (redacción ficticia)",
+      "fecha": "2026-07-20",
+      "categoria": "Sostenibilidad",
+      "resumen": "Mangas desmontables, capas y sobrefaldas permiten transformar un vestido y usarlo en otras celebraciones.",
+      "cuerpo": "Una manera sencilla de que un vestido de fiesta se use más es diseñarlo por partes. Las mangas desmontables, las capas y las sobrefaldas cambian la silueta sin coser nada nuevo.\n\nTambién conservamos los retazos de tela para forrar botones y hacer accesorios a juego.",
+      "fuente": "",
+      "prendas": [
+        "XV-003",
+        "XV-008",
+        "XV-012"
+      ]
+    },
+    {
+      "id": "ART-006",
+      "titulo": "Bordados que cuentan de dónde venimos",
+      "imagen": "recursos/fotos/ia/ART-006.jpg",
+      "autor": "Lucía Barragán (redacción ficticia)",
+      "fecha": "2026-06-12",
+      "categoria": "Moda mexicana",
+      "resumen": "La colección Raíces y Coronas toma motivos de la talavera y del rebozo para vestidos de XV.",
+      "cuerpo": "México tiene una tradición textil enorme y diversa. En la colección Raíces y Coronas nos inspiramos en dos referencias muy conocidas: los dibujos de la talavera poblana y la forma de llevar el rebozo sobre los hombros.\n\nNo copiamos diseños de ninguna comunidad: creamos motivos propios inspirados en esas formas, y lo decimos así.",
+      "fuente": "",
+      "prendas": [
+        "XV-009",
+        "XV-010"
+      ]
+    }
+  ],
+  "favoritos": {
+    "CLI-001": [
+      "HC-001",
+      "HC-007"
+    ],
+    "CLI-002": [],
+    "CLI-003": [
+      "XV-003"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Solenne, casa de alta costura ficticia: colecciones de gala, novia y XV años, Atelier Privé, citas y encargos. Prototipo académico.">
+  <title>Solenne | Casa de alta costura</title>
+  <meta name="theme-color" content="#f8f5ed">
+  <link rel="icon" href="recursos/imagenes/marca/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="recursos/imagenes/marca/icono-192.png">
+  <!-- Aplica el tema guardado antes de pintar, para evitar un destello blanco en modo oscuro -->
+  <script>
+    try {
+      var t = localStorage.getItem("solenne-tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "oscuro" : "claro");
+      document.documentElement.dataset.tema = t;
+    } catch (e) { document.documentElement.dataset.tema = "claro"; }
+  </script>
+  <link rel="preload" href="recursos/fuentes/bodoni-moda-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="recursos/fuentes/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/moderno.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-area="publica">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <div class="app">
+    <header class="encabezado">
+      <button class="encabezado__menu" id="boton-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <button class="logo" id="logo" type="button" aria-label="Solenne, ir a La Maison">
+        <img src="recursos/imagenes/marca/monograma.svg" alt="" width="36" height="36">
+        <span class="logo__texto"><span class="logo__nombre">Solenne</span><span class="logo__descriptor">Alta costura</span></span>
+      </button>
+      <p class="encabezado__titulo" id="titulo-contextual" aria-live="polite">La Maison</p>
+      <div class="encabezado__acciones">
+        <button class="boton-icono buscar-global" id="boton-buscar" type="button" aria-label="Buscar en toda la casa" aria-keyshortcuts="Control+K Meta+K">
+          <span aria-hidden="true" class="buscar-global__lupa">⌕</span><span class="buscar-global__texto">Buscar</span><kbd class="buscar-global__atajo">Ctrl K</kbd>
+        </button>
+        <button class="boton-icono" id="boton-tema" type="button" aria-pressed="false" aria-label="Activar modo oscuro"><span aria-hidden="true" id="icono-tema">☾</span></button>
+        <button class="boton-icono boton-instalar" id="boton-instalar" type="button" hidden>Instalar app</button>
+        <button class="perfil" id="perfil-encabezado" type="button" aria-label="Perfil activo: abrir Mi Maison">
+          <span class="perfil__icono" aria-hidden="true">M</span>
+          <span class="perfil__nombre">Perfil</span>
+        </button>
+        <button class="boton boton--area" id="boton-area" type="button">Backstage</button>
+      </div>
+      <p class="encabezado__aviso" id="aviso-area" hidden>Backstage es un entorno académico simulado, sin autenticación: cualquier persona con el enlace puede usarlo.</p>
+    </header>
+
+    <div class="cuerpo">
+      <nav class="menu" id="menu" aria-label="Menú principal"></nav>
+      <main class="principal" id="contenido" tabindex="-1">
+        <div class="carga" role="status"><span class="carga__punto" aria-hidden="true"></span><span>Cargando la casa…</span></div>
+        <noscript><p>Esta aplicación necesita JavaScript activado.</p></noscript>
+      </main>
+    </div>
+
+    <footer class="barra" aria-label="Barra de estado">
+      <p class="barra__item"><span class="barra__etiqueta">Vista</span> <span id="estado-vista">Cargando</span></p>
+      <p class="barra__item"><span class="barra__etiqueta">Perfil</span> <span id="estado-perfil">Sin perfil</span></p>
+      <p class="barra__item"><span class="barra__etiqueta">Favoritos</span> <span id="estado-favoritos">0</span></p>
+      <p class="barra__item" aria-live="polite"><span class="barra__etiqueta">Datos</span> <span id="estado-guardado">Sin cambios</span></p>
+      <p class="barra__item"><span class="barra__etiqueta">APIs</span> <span id="estado-api">Normal</span></p>
+      <p class="barra__item barra__item--autor">Prototipo académico. Carlos Daniel Guzmán Morales y Bryan Sánchez Domínguez</p>
+    </footer>
+  </div>
+
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+</body>
+</html>
